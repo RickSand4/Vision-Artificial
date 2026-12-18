@@ -1,0 +1,16 @@
+com\mycompany\analisisimagenes\Binarizacion.class
+com\mycompany\analisisimagenes\ImageViewer.class
+com\mycompany\analisisimagenes\ExpansionHistograma.class
+com\mycompany\analisisimagenes\Grafica.class
+com\mycompany\analisisimagenes\NumeroComplejo.class
+com\mycompany\analisisimagenes\ConversionGrises.class
+com\mycompany\analisisimagenes\ImageManager.class
+com\mycompany\analisisimagenes\AnalisisImagenes.class
+com\mycompany\analisisimagenes\Gestor.class
+com\mycompany\analisisimagenes\HistogramaFrecuencias.class
+com\mycompany\analisisimagenes\OperacionesMorfologicas.class
+com\mycompany\analisisimagenes\Ruido.class
+com\mycompany\analisisimagenes\HerramientasColor.class
+com\mycompany\analisisimagenes\Convolucion.class
+com\mycompany\analisisimagenes\FFTCalculo.class
+com\mycompany\analisisimagenes\HerramientasColor$CanalColor.class
